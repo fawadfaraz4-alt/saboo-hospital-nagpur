@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Saboo Hospital</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #0077b6;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background-color: #023e8a;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        section {
+            padding: 20px;
+            display: none;
+        }
+        .active {
+            display: block;
+        }
+        footer {
+            background-color: #0077b6;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+
+    <script>
+        function showPage(pageId) {
+            document.getElementById("home").classList.remove("active");
+            document.getElementById("about").classList.remove("active");
+
+            document.getElementById(pageId).classList.add("active");
+        }
+
+        window.onload = function() {
+            showPage("home");
+        }
+    </script>
+</head>
+
+<body>
+
+<header>
+    <h1>Saboo Hospital</h1>
+    <p>Your Health, Our Priority</p>
+</header>
+
+<nav>
+    <a onclick="showPage('home')">Home</a>
+    <a onclick="showPage('about')">About</a>
+</nav>
+
+<!-- HOME PAGE -->
+<section id="home">
+    <h2>Welcome</h2>
+    <p>Welcome to Saboo Hospital. We provide the best medical services with modern equipment and experienced doctors.</p>
+
+    <h2>Services</h2>
+    <ul>
+        <li>24/7 Emergency</li>
+        <li>OPD Services</li>
+        <li>ICU Facility</li>
+        <li>Pharmacy</li>
+    </ul>
+</section>
+
+<!-- ABOUT PAGE -->
+<section id="about">
+    <h2>About Us</h2>
+    <p>Saboo Hospital is dedicated to providing high-quality healthcare services. Our team of expert doctors and staff ensure the best treatment for every patient.</p>
+
+    <h2>Our Mission</h2>
+    <p>To deliver affordable and quality healthcare to everyone.</p>
+</section>
+
+<footer>
+    <p>Contact: 89288894943</p>
+    <p>Location: Laxminagar, Sevagram Road</p>
+</footer>
+
+</body>
+</html>
